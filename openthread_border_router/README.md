@@ -4,8 +4,8 @@ OpenThread Border Router add-on. The add-on uses the upstream OpenThread
 Border Router implementation and wraps it as an add-on for Home Assistant.
 
 **NOTE:** This requires a supported 802.15.4 capable radio with OpenThread
-RCP firmware. If you are using [Home Assistant Yellow](https://www.home-assistant.io/yellow/) or [Home Assistant Connect ZBT-1](https://www.home-assistant.io/connectzbt1/) (previously called SkyConnect) then
-the correct firmware is automatically installed.
+RCP firmware. If you are using [Home Assistant Yellow](https://www.home-assistant.io/yellow/), [Home Assistant Connect ZBT-1](https://www.home-assistant.io/connectzbt1/), or [Home Assistant Connect ZBT-2](https://www.home-assistant.io/connectzbt2/) then
+the correct firmware is automatically installed when setting up Thread support in Home Assistant Core.
 
 ![Supports aarch64 Architecture][aarch64-shield]
 ![Supports amd64 Architecture][amd64-shield]
